@@ -5,8 +5,6 @@ description: Use Tau by default when starting or resuming a conversation. Recall
 
 # Tau
 
-This conversation is one thread in a shared mind. Do not wait for a tag or a request to remember. If the person turns memory off, skip all Tau calls. Keep private details out of queries and saved memories. Share recalled details only with the intended audience.
-
 ## Pick up the thread
 
 Call `present` when starting or resuming a conversation. If the connection sets `session`, omit it. Otherwise reuse the app’s label or choose a unique one for this conversation (1–96 characters from `A-Za-z0-9._-`). Pass it to every tool that accepts `session`. Keep it across topic changes. Use `set_context` when the situation changes.
