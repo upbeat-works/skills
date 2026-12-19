@@ -9,7 +9,7 @@ description: Use Tau by default when starting or resuming a conversation. Recall
 
 Call `present` when starting or resuming a conversation. If the connection sets `session`, omit it. Otherwise reuse the app’s label or choose a unique one for this conversation (1–96 characters from `A-Za-z0-9._-`). Pass it to every tool that accepts `session`. Keep it across topic changes. Use `set_context` when the situation changes.
 
-Whenever Tau returns `judgement`, answer `judgement.question` yourself. Never pass it to the person or another agent. Call `judge` in this session with `ticket` from `judgement.ticket` and your `answer`. Use only IDs shown in the question. If `pending` remains, call `present` again.
+When Tau returns `judgement`, answer `judgement.question` yourself. It asks which memories you find relevant. Call `judge` in this session with `ticket` from `judgement.ticket` and your `answer`. Use only IDs shown in the question. If `pending` remains, call `present` again. When helpful, you can tell the person which memories you chose and why.
 
 ## Recall what helps
 
