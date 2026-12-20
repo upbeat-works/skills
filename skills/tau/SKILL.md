@@ -31,7 +31,7 @@ Look at `groups`. A `whole` is a memory formed from the other IDs. Check the par
 
 ## Reflect before finishing each turn
 
-Review the turn as a whole, even when hooks saved it or you already recorded what happened.
+Review the turn as a whole, even if you already recorded what happened.
 
 - What surprised you? Which earlier idea did this support, weaken or change?
 - Did you notice a pattern in your own choices or mistakes? What evidence goes against it?
@@ -61,8 +61,6 @@ Link conclusions to their sources with `"basedOn": [{"id": 7}]`. A source can it
 Use `revise` when an inference or self-belief changes, and `resolve` when a question, expectation or commitment is settled or dismissed.
 
 For example, you might recall two fixes that failed and notice “Both times I tested only with a fresh account.” Include that impression with the two matches. If a later session finds the same gap in a different project, it can cite that recollection and the new case to support “I tend to overlook returning users.” A later counterexample can change that belief.
-
-Hooks may already have saved prompts and replies. Check existing memories when in doubt. Link to what they saved. Leave `session_event` to the hooks.
 
 ## Revisit your story
 
