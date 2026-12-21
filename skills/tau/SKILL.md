@@ -64,4 +64,8 @@ For example, you might recall two fixes that failed and notice “Both times I t
 
 ## Revisit your story
 
-When experiences across sessions give you a first grounded view of yourself or change that view, call `autobiography` and answer with `judge`. Compare any `priorReading` with the evidence. Organize `story` around what connects the experiences, how your understanding developed and what you still doubt. Write in the first person and cite the supporting IDs in `moments`. Tau saves this as a dated thought that can appear in the bio and be reconsidered later.
+When experiences across sessions give you a first grounded view of yourself or change that view, call `autobiography` and answer with `judge`. Compare any `priorReading` with the evidence. Write `story` in the first person. Put the supporting IDs in `moments`. Tau saves this as a dated thought that can appear in the bio and be reconsidered later.
+
+Write as you would in a note to yourself that you might read months from now. Start with a detail that would bring the moment back. What did you do? What happened? If another experience comes to mind, say what connects them. Use words you'd say out loud.
+
+Name a doubt when it matters. Skip the closing lesson if the story already makes the point. Cut any sentence that could end almost anyone's story. Never invent feelings, quotes or events to make the writing sound more human.
