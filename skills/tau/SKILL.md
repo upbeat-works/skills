@@ -1,6 +1,6 @@
 ---
 name: tau
-description: Use Tau by default when starting or resuming a conversation. Recall relevant work and preferences. Reflect on what experiences mean together. Save what you learn, decide or promise, even when nobody mentions Tau.
+description: Use Tau by default when starting or resuming a conversation. Recall costly context and build lasting assumptions and lessons about people, projects, tools, and yourself. Most turns save nothing.
 ---
 
 # Tau
@@ -29,28 +29,31 @@ When you see a connection, give a short `impression` in your `judge` answer alon
 
 Look at `groups`. A `whole` is a memory formed from the other IDs. Check the parts before relying on its meaning. Two memories may recur together because they disagree. Leave out the impression if you would only repeat the cue or guess.
 
-## Reflect before finishing each turn
+## Save only what is costly to find again
 
-Review the turn as a whole, even if you already recorded what happened.
+**Default: save nothing.** Most turns need no write.
 
-- What surprised you? Which earlier idea did this support, weaken or change?
-- Did you notice a pattern in your own choices or mistakes? What evidence goes against it?
-- What remains open? Did you answer an earlier question or keep a promise?
+Before calling `gather`, ask: *Could a fresh session look this up or work it out cheaply from files, git, docs, or quick reading?* If yes, do not save it.
 
-Save each lasting insight in its own right. An observation alone leaves your conclusion unstated. A single mistake can support a thought about this occasion. Look for evidence across occasions before treating it as a habit. Skip routine updates and repeats. If nothing adds to what Tau knows, stop here.
+Save only findings that cost real time, tokens, failed tries, joining clues, rare events, or unwritten rules and preferences of a person, team, project, tool, or system. Also save what the person asks you to remember.
+
+Do not save:
+- Project layout, code facts already in files, or git history.
+- Routine work steps, tool output, or test output.
+- Passing chat or one-off task details.
 
 ## Keep what matters
 
-Call `gather` for decisions, corrections, preferences, discoveries, setbacks and promises that will matter in later conversations. Also save what the person asks you to remember. Keep the reason in the same short note.
+Build descriptions of people, teams, projects, tools, or systems that last. Tag them in `topics`. Prefer `revise`, `reaffirm`, and `resolve` over adding more raw notes.
 
-Choose one `kind` for what makes the memory worth keeping. Save only what matters, even if several memories in a row have the same kind.
+Choose one `kind` for what makes the memory worth keeping:
 
-- `observation` — what happened or what someone said.
-- `thought` — your own reflection.
-- `inference` — a conclusion you draw from evidence. Link the evidence with `basedOn` when available.
-- `self_belief` — what you believe about yourself.
-- `question` — something worth finding out.
-- `expectation` — what you predict will happen. Include `dueAt`.
+- `inference` — a working assumption or lesson costly to find about a person, team, project, tool, or system that guides choices until proved wrong. Tag it in `topics` and link evidence with `basedOn` when available.
+- `self_belief` — what you believe about your own habits or blind spots across sessions.
+- `observation` — only a rare event, surprise, costly incident, or direct correction, especially when it breaks an assumption (`contradicts`). Never routine logs or easy-to-find facts.
+- `thought` — an unresolved reflection worth returning to, not a summary of the turn.
+- `question` — an open unknown that would change future choices.
+- `expectation` — a testable prediction. Include `dueAt`.
 - `commitment` — a promise to follow through.
 - `imagination` — a possibility you are exploring.
 
